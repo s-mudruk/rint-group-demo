@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="57" viewBox="0 0 76 57">
+<defs>
+<linearGradient id="milk" x1="0%" y1="0%" x2="75%" y2="100%"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#D4CAFF"/></linearGradient>
+<linearGradient id="side" x1="0%" y1="0%" x2="75%" y2="100%"><stop stop-color="#9480EE"/><stop offset="1" stop-color="#4D369C"/></linearGradient>
+<linearGradient id="violet" x1="0%" y1="0%" x2="75%" y2="100%"><stop stop-color="#C4B6FF"/><stop offset="1" stop-color="#795CDB"/></linearGradient>
+<linearGradient id="sun" x1="0%" y1="0%" x2="75%" y2="100%"><stop stop-color="#FFE9B3"/><stop offset="1" stop-color="#FFB365"/></linearGradient>
+<linearGradient id="ink" x1="0%" y1="0%" x2="75%" y2="100%"><stop stop-color="#574578"/><stop offset="1" stop-color="#231B42"/></linearGradient>
+</defs>
+<path d="M12 9 42 4 46 6V48L15 51 12 49Z" fill="url(#side)"/>
+<path d="M15 11 46 6V48L15 51Z" fill="url(#violet)"/>
+<path d="M20 14 42 11V48L20 50Z" fill="url(#ink)"/>
+<path d="M22 15 40 12V48L22 49Z" fill="url(#sun)"/>
+<path d="M20 14 35 17V52L20 50Z" fill="url(#milk)"/>
+<path d="M35 17 37 16V51L35 52Z" fill="#A593E3"/>
+<rect x="29" y="29" width="4" height="9" rx="1.7" fill="#514394"/>
+<g transform="rotate(10 53 34)">
+<rect x="44" y="19" width="19" height="33" rx="4.8" fill="url(#ink)"/>
+<rect x="46" y="21" width="15" height="28.5" rx="3" fill="url(#violet)"/>
+<path d="M51 22H56" stroke="#271C50" stroke-width="2.4" stroke-linecap="round"/>
+<path d="m50 35 2.5 2.5L57 32" stroke="white" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M53 14q4-3 8 1M51 9q7-4.5 14 2" fill="none" stroke="#886EEA" stroke-width="2.1" stroke-linecap="round"/>
+</svg>
